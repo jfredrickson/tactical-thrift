@@ -6526,5 +6526,29 @@
     "tenMonthAverage": 62.82953,
     "tenthMonthPrice": "60.9093",
     "tenthMonthPriceDate": "2026-11-30"
+  },
+  {
+    "date": "2027-01-01T00:00:00.000Z",
+    "fund": "C",
+    "invested": false,
+    "tenMonthAverage": 118.96513999999999,
+    "tenthMonthPrice": "117.5700",
+    "tenthMonthPriceDate": "2026-12-31"
+  },
+  {
+    "date": "2027-01-01T00:00:00.000Z",
+    "fund": "S",
+    "invested": false,
+    "tenMonthAverage": 111.32184,
+    "tenthMonthPrice": "108.0570",
+    "tenthMonthPriceDate": "2026-12-31"
+  },
+  {
+    "date": "2027-01-01T00:00:00.000Z",
+    "fund": "I",
+    "invested": false,
+    "tenMonthAverage": 62.582530000000006,
+    "tenthMonthPrice": "59.8712",
+    "tenthMonthPriceDate": "2026-12-31"
   }
 ]
